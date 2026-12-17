@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation | Alex & Olivia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- COVER -->
+    <section class="cover" id="cover">
+        <div class="cover-content">
+            <p class="small-title">THE WEDDING OF</p>
+            <h1>Alex <span>&</span> Olivia</h1>
+            <p class="cover-date">20 . 12 . 2026</p>
+            <div class="cover-line"></div>
+            <p class="guest">Kepada Yth.</p>
+            <h3>Tamu Undangan</h3>
+            <button onclick="openInvitation()">Buka Undangan</button>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content" class="hidden">
+
+        <!-- HERO -->
+        <section class="hero">
+            <p class="small-title">WE ARE GETTING MARRIED</p>
+            <h1>Alex <span>&</span> Olivia</h1>
+            <p class="date">Minggu, 20 Desember 2026</p>
+            <div class="hero-photo">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200" alt="Wedding">
+            </div>
+            <p class="quote">
+                "Dan di antara tanda-tanda kekuasaan-Nya
+                ialah Dia menciptakan pasangan hidup
+                untukmu dari jenismu sendiri."
+            </p>
+        </section>
+
+        <!-- COUPLE -->
+        <section class="couple section">
+            <p class="small-title">THE BRIDE & GROOM</p>
+            <h2>Happy Couple</h2>
+
+            <div class="couple-container">
+                <div class="person">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600" alt="Bride">
+                    <h3>Olivia Putri</h3>
+                    <p>Putri dari Bapak William & Ibu Sarah</p>
+                </div>
+
+                <div class="ampersand">&</div>
+
+                <div class="person">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600" alt="Groom">
+                    <h3>Alexandra Wijaya</h3>
+                    <p>Putra dari Bapak David & Ibu Maria</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- COUNTDOWN -->
+        <section class="countdown section">
+            <p class="small-title">SAVE THE DATE</p>
+            <h2>Counting Down</h2>
+            <div class="timer">
+                <div><strong id="days">00</strong><span>Hari</span></div>
+                <div><strong id="hours">00</strong><span>Jam</span></div>
+                <div><strong id="minutes">00</strong><span>Menit</span></div>
+                <div><strong id="seconds">00</strong><span>Detik</span></div>
+            </div>
+        </section>
+
+        <!-- EVENT -->
+        <section class="event section">
+            <p class="small-title">JOIN OUR SPECIAL DAY</p>
+            <h2>Wedding Event</h2>
+
+            <div class="event-container">
+                <div class="event-card">
+                    <div class="event-icon">♡</div>
+                    <h3>Akad Nikah</h3>
+                    <p>Minggu, 20 Desember 2026</p>
+                    <p>09.00 - 11.00 WIB</p>
+                    <p>Gedung Serbaguna Medan</p>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-icon">✧</div>
+                    <h3>Resepsi</h3>
+                    <p>Minggu, 20 Desember 2026</p>
+                    <p>11.00 - 15.00 WIB</p>
+                    <p>Gedung Serbaguna Medan</p>
+                </div>
+            </div>
+
+            <a class="location-button"
+               href="https://www.google.com/maps/search/?api=1&query=Gedung+Serbaguna+Medan"
+               target="_blank">
+               Lihat Lokasi
+            </a>
+        </section>
+
+        <!-- LOVE STORY -->
+        <section class="story section">
+            <p class="small-title">OUR JOURNEY</p>
+            <h2>Love Story</h2>
+
+            <div class="story-item">
+                <span>2022</span>
+                <h3>First Meet</h3>
+                <p>Kami pertama kali bertemu dan mulai mengenal satu sama lain.</p>
+            </div>
+
+            <div class="story-item">
+                <span>2024</span>
+                <h3>Falling in Love</h3>
+                <p>Seiring berjalannya waktu, kami menyadari bahwa kami memiliki perasaan yang sama.</p>
+            </div>
+
+            <div class="story-item">
+                <span>2026</span>
+                <h3>Forever Together</h3>
+                <p>Dengan penuh kebahagiaan, kami memutuskan untuk melangkah ke jenjang pernikahan.</p>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="gallery section">
+            <p class="small-title">OUR MEMORIES</p>
+            <h2>Photo Gallery</h2>
+
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding memory">
+                <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=700" alt="Wedding memory">
+                <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700" alt="Wedding memory">
+                <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?w=700" alt="Wedding memory">
+            </div>
+        </section>
+
+        <!-- RSVP -->
+        <section class="rsvp section">
+            <p class="small-title">BE A PART OF OUR DAY</p>
+            <h2>Wedding Wishes</h2>
+            <p>Berikan konfirmasi kehadiran dan ucapan terbaik untuk kami.</p>
+
+            <form id="rsvp-form">
+                <input type="text" id="guest-name" placeholder="Nama lengkap" required>
+
+                <select id="attendance" required>
+                    <option value="">Konfirmasi kehadiran</option>
+                    <option value="Hadir">Hadir</option>
+                    <option value="Tidak Hadir">Tidak Hadir</option>
+                </select>
+
+                <textarea id="message" placeholder="Tulis ucapan dan doa..." required></textarea>
+
+                <button type="submit">Kirim Ucapan</button>
+            </form>
+
+            <div id="thank-you" class="thank-you hidden">
+                Terima kasih atas ucapan dan doa terbaiknya!
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>THANK YOU</p>
+            <h2>Alex & Olivia</h2>
+            <span>With Love, Forever.</span>
+            <p class="copyright">© 2026 Wedding Invitation</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
